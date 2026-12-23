@@ -1,6 +1,6 @@
 # Release notes
 
-## v0.1.0 — unreleased
+## v0.1.0 — Initial Windows release
 
 **New users** · [Install on Windows](docs/installation.md) → [Connect a client](docs/configuration.md) → [Try a prompt](examples/README.md)
 

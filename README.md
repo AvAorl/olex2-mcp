@@ -20,7 +20,7 @@ Ask **“In sample/model.res, measure the nearest contact to C1 and inspect Q1. 
 
 ## Requirements and quick start
 
-Use Windows, PowerShell and external Python 3.12 x64. Python 3.13 is allowed but unverified. File analysis works without the GUI. For visualization use Olex2 1.5 with its own embedded Python. Calculations require separately licensed SHELX programs.
+Use Windows, PowerShell and external Python 3.12 x64. Windows CI tests file tools on Python 3.12 and 3.13. Local Olex2 integration was tested with 3.12. File analysis works without the GUI. For visualization use Olex2 1.5 with its own embedded Python. Calculations require separately licensed SHELX programs.
 
 From a fresh checkout run the following commands. For GUI support first launch and close Olex2, then add `-Bridge` to the install command. Existing user scripts are protected.
 

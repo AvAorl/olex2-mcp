@@ -20,7 +20,7 @@
 
 ## 系统要求与快速安装
 
-使用 Windows、PowerShell 和外部 Python 3.12 x64。允许安装 3.13，尚未验证。文件分析可独立运行。绘图需要 Olex2 1.5 及其内置 Python，计算另需具备使用许可的 SHELX 程序。
+使用 Windows、PowerShell 和外部 Python 3.12 x64。Windows 自动测试覆盖 Python 3.12 和 3.13 的文件工具。本地 Olex2 联调使用 3.12。文件分析可独立运行。绘图需要 Olex2 1.5 及其内置 Python，计算另需具备使用许可的 SHELX 程序。
 
 在新下载的项目目录中运行以下命令。需要图形控制时，先启动并关闭一次 Olex2，在安装命令末尾加 `-Bridge`。安装器会保护已有用户脚本。
 
