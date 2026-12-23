@@ -58,6 +58,14 @@ class Tests(unittest.IsolatedAsyncioTestCase):
                 await c.initialize()
                 tools = await c.list_tools()
                 self.assertEqual(len(tools.tools), 22)
+                names = {tool.name for tool in tools.tools}
+                for filename in ("README.md", "README_CN.md"):
+                    page = Path(__file__).resolve().parents[1] / filename
+                    rows = page.read_text("utf8").splitlines()
+                    documented = [
+                        row.split("`")[1] for row in rows if row.startswith("| `")
+                    ]
+                    self.assertCountEqual(documented, names, filename)
 
                 async def call(tool, args, deny=False):
                     r = await c.call_tool(tool, args)
