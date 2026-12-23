@@ -1,3 +1,15 @@
+<#
+.SYNOPSIS
+Install the local MCP server in a dedicated virtual environment.
+.PARAMETER Python
+Python 3.12 executable name or full path.
+.PARAMETER Bridge
+Install a new user hook after closing Olex2. Existing hooks are protected.
+.PARAMETER Site
+Path to the Olex2 user site-packages folder for a specific profile.
+.EXAMPLE
+.\scripts\install.ps1 -Bridge -Site 'D:\Profile\site-packages'
+#>
 param([string]$Python='python',[switch]$Bridge,[string]$Site)
 $ErrorActionPreference='Stop'
 $root=Split-Path $PSScriptRoot
