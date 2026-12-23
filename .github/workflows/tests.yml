@@ -4,12 +4,17 @@ permissions:
   contents: read
 jobs:
   test:
+    name: Windows / Python ${{ matrix.python }}
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.12', '3.13']
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: ${{ matrix.python }}
       - shell: pwsh
         run: |
           $env:OLEX2_MCP_HOME = Join-Path $env:RUNNER_TEMP 'test-state'
