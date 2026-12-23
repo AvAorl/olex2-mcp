@@ -46,3 +46,16 @@ seed/
 *.bak
 *.tmp
 Thumbs.db
+
+# Local IPC and client exports
+*.ask
+*.reply
+*.sending
+*.approved
+*.used
+claude_desktop_config.json
+mcp_config.json
+*.jpeg
+*.tiff
+*.hkl.gz
+*.cif.gz
