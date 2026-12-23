@@ -1,0 +1,19 @@
+name: Windows tests
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - shell: pwsh
+        run: |
+          $env:OLEX2_MCP_HOME = Join-Path $env:RUNNER_TEMP 'test-state'
+          ./scripts/install.ps1
+          ./.venv/Scripts/python.exe -X utf8 -m unittest discover -s tests -v
+          if ($LASTEXITCODE) { throw 'Tests failed' }
+          ./scripts/uninstall.ps1

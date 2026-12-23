@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "olex2": {
+      "command": "C:/Tools/olex2-mcp/.venv/Scripts/python.exe",
+      "args": ["-X", "utf8", "-m", "olex2_mcp.server"]
+    }
+  }
+}
