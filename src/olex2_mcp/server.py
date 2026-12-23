@@ -193,7 +193,11 @@ def get_current_structure():
 
 @tool()
 def list_project(project: str):
-    """Group by stem with SHA256 and modification time. Latest LST by timestamp."""
+    """List files by stem with SHA256 and timestamps. Identify the latest LST.
+
+    First access can back up the entire project, including all subfolders.
+    Only use a dedicated folder that the user has authorized.
+    """
     groups = {}
     latest = None
     for p in ready(project).iterdir():
