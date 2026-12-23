@@ -1,6 +1,8 @@
 # Olex2 MCP Server
 
-[English](README.md) · [简体中文](README_CN.md)
+[English](README.md) · 简体中文
+
+[安装](docs/installation.md) · [客户端配置](docs/configuration.md) · [使用示例](examples/README.md) · [故障排查](docs/troubleshooting.md)
 
 [![Windows tests](https://github.com/AvAorl/olex2-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/AvAorl/olex2-mcp/actions/workflows/tests.yml)
 [![Python](https://img.shields.io/badge/Python-3.12%20%7C%203.13-blue)](pyproject.toml)
